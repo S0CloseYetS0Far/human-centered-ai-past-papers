@@ -42,7 +42,7 @@ window.STUDY_DATA = {
       "short": "Midterm Nov 2026",
       "order": 6,
       "file": "exams/Midterm/Midterm_1st_2026(08-nov-2026)/",
-      "notes": "Six phone photos (page1–page6.jpeg) of printed pages 2–7 of 7; the cover page is not included. Fully readable. Q2(c) shows only part i."
+      "notes": "Six phone photos (page1–page6.jpeg) of printed pages 2–7 of 7; the cover page is not included. The bottom of page 3 is cropped below Q2(c) part i, so a part ii may be missing."
     }
   },
   "chapters": [
@@ -50,7 +50,7 @@ window.STUDY_DATA = {
       "id": "ch1",
       "number": 1,
       "title": "From HCI to Ubiquitous Intelligence",
-      "slides": "slides/Module1_HCAI.pdf",
+      "slides": "slides/Module1_HCAI_V2-UPDATED.pdf",
       "summary": "How human–computer interaction evolved into intelligent, pervasive, context-aware systems, and what makes AI human-centered.",
       "topics": [
         "HCI definition (ACM SIGCHI) and contributing disciplines",
@@ -79,13 +79,13 @@ window.STUDY_DATA = {
         "Supertools",
         "Active appliance"
       ],
-      "slideCount": 43
+      "slideCount": 46
     },
     {
       "id": "ch2",
       "number": 2,
       "title": "Human-Centered Design for Intelligent Systems",
-      "slides": "slides/Module2_HCAI.pdf",
+      "slides": "slides/Module2_HCAI_V2 UPDATED.pdf",
       "summary": "Processes, methods, frameworks, guidelines and principles for designing intelligent systems around what users need.",
       "topics": [
         "Design thinking: desirable (people), feasible (technology), viable (business)",
@@ -112,7 +112,7 @@ window.STUDY_DATA = {
         "PAIR",
         "Participatory design"
       ],
-      "slideCount": 55
+      "slideCount": 84
     },
     {
       "id": "ch3",
@@ -284,13 +284,14 @@ window.STUDY_DATA = {
         }
       ],
       "slideRefs": [
-        "Module 1, p.33 – HCAI design metaphors (Teammate vs. Tele-bot)"
+        "Module 1, p.33 – HCAI design metaphors (Teammate vs. Tele-bot)",
+        "Module 1, p.35 – Guess the Metaphor answers"
       ],
       "solution": {
         "correctOption": "A",
         "answer": "A — Tele-bot.",
         "steps": [
-          "Module 1, p.33: **Tele-bot**: \"AI is remotely operated, acting as your hands in another place (**e.g., a surgeon controlling a surgical robot**).\" This is the slide's own example.",
+          "Module 1, p.33: **Tele-bot**: \"AI is remotely operated, acting as your hands in another place (**e.g., a surgeon controlling a surgical robot**).\" This is the slide's own example. Module 1, p.35 also gives \"A surgical robot moves exactly as a surgeon directs from a console\" → Tele-bot.",
           "Tool means AI acts only when you trigger it, like a hammer. Assured autonomy means the AI runs on its own with verified safety. The robot here is remotely operated and moves exactly as directed, so it is a tele-bot."
         ]
       }
@@ -319,13 +320,13 @@ window.STUDY_DATA = {
         }
       ],
       "slideRefs": [
-        "Module 2, p.29 – HCAI two-dimensional framework"
+        "Module 2, p.41 – HCAI two-dimensional framework"
       ],
       "solution": {
         "correctOption": "B",
         "answer": "B — Two separate dimensions, so a system can be high on both at once.",
         "steps": [
-          "Module 2, p.29: \"**Two separate axes, not one dial**: Human Control and Computer Automation.\"",
+          "Module 2, p.41: \"**Two separate axes, not one dial**: Human Control and Computer Automation.\"",
           "\"A system can score high on both at once — that's the goal, not a contradiction.\" That is the HCAI goal quadrant.",
           "A and C describe the old one-dimensional view that the framework rejects."
         ]
@@ -355,13 +356,13 @@ window.STUDY_DATA = {
         }
       ],
       "slideRefs": [
-        "Module 2, p.30 – HCAI framework application levels"
+        "Module 2, p.42 – HCAI framework application levels"
       ],
       "solution": {
         "correctOption": "A",
         "answer": "A — Consequential applications.",
         "steps": [
-          "Module 2, p.30 lists three levels. **Consequential applications** are \"medical, legal, **financial** systems\", where errors cause \"real, lasting harm — a wrong diagnosis, **an unfair loan denial**.\"",
+          "Module 2, p.42 lists three levels. **Consequential applications** are \"medical, legal, **financial** systems\", where errors cause \"real, lasting harm — a wrong diagnosis, **an unfair loan denial**.\"",
           "Recommender systems are low-stakes suggestions (search, shopping). Life-critical systems are things like self-driving cars and surgical robots, where an error can threaten life.",
           "A loan decision is financial and can cause lasting harm, but it does not threaten life, so it is consequential."
         ]
@@ -391,13 +392,14 @@ window.STUDY_DATA = {
         }
       ],
       "slideRefs": [
-        "Module 2, p.38 – Microsoft AI-Human Interaction Guidelines and Google Responsible AI Guidelines"
+        "Module 2, p.45 – Microsoft AI-Human Interaction Guidelines",
+        "Module 2, p.50 – Google Responsible AI Guidelines"
       ],
       "solution": {
         "correctOption": "C",
         "answer": "C — Microsoft's guidelines focus on how the AI behaves and communicates during interaction, while Google's focus on the development process behind the system.",
         "steps": [
-          "Look at the two lists on Module 2, p.38.",
+          "The slides state the difference directly. Module 2, p.45: Microsoft's are \"focused on how an AI system should behave and communicate during interaction\". Module 2, p.50: Google's are \"focused more on the development process behind the system\".",
           "**Microsoft** (AI-Human **Interaction** Guidelines): make clear what the system can do, time services based on context, show contextually relevant info, match social norms, support efficient invocation/dismissal, learn from user behavior. All of these are about how the AI behaves with the user.",
           "**Google** (Responsible AI Guidelines): use a human-centered design approach, identify multiple assessment metrics, directly examine raw data, understand data/model limitations, test thoroughly, continue monitoring after deployment. All of these are steps in building the system.",
           "So Microsoft = interaction behavior and Google = development process. That is C. A swaps them, and B is wrong because neither list is about visual design."
@@ -428,14 +430,15 @@ window.STUDY_DATA = {
         }
       ],
       "slideRefs": [
-        "Module 2, p.38 – Microsoft AI-Human Interaction Guidelines"
+        "Module 2, p.45 – Microsoft AI-Human Interaction Guidelines",
+        "Module 2, p.50 – Google Responsible AI Guidelines"
       ],
       "solution": {
         "correctOption": "B",
         "answer": "B — Support efficient invocation and dismissal.",
         "steps": [
-          "Microsoft guideline 7 on Module 2, p.38: \"**Support efficient invocation/dismissal**\".",
-          "\"Continue monitoring after deployment\" (Google 6) and \"Directly examine raw data\" (Google 3) are both from the **Google** Responsible AI list on the same slide."
+          "Microsoft guideline 7 on Module 2, p.45: \"**Support efficient invocation/dismissal**\".",
+          "\"Continue monitoring after deployment\" (Google 6) and \"Directly examine raw data\" (Google 3) are both from the **Google** Responsible AI list (Module 2, p.50)."
         ]
       }
     },
@@ -463,13 +466,13 @@ window.STUDY_DATA = {
         }
       ],
       "slideRefs": [
-        "Module 2, p.41 – Inclusive design for intelligent systems"
+        "Module 2, p.67 – Inclusive design for intelligent systems"
       ],
       "solution": {
         "correctOption": "C",
         "answer": "C — Flexibility in use.",
         "steps": [
-          "Module 2, p.41: **Flexibility in Use**: \"Accommodates wide range of preferences and abilities. **Multiple interaction modalities (voice, touch, gesture).**\"",
+          "Module 2, p.67: **Flexibility in Use**: \"Accommodates wide range of preferences and abilities. **Multiple interaction modalities (voice, touch, gesture).**\"",
           "The question repeats both parts: \"preferences and abilities\" and \"voice, touch, or gesture\".",
           "Simple and intuitive is about being easy to understand. Tolerance for error is about minimising harm from accidental actions."
         ]
@@ -527,8 +530,9 @@ window.STUDY_DATA = {
       "slideRefs": [
         "Module 1, p.12 – Design principles (visibility, consistency)",
         "Module 1, p.33 – HCAI design metaphors (teammate, control center)",
-        "Module 2, p.29 – HCAI two-dimensional framework quadrants",
-        "Module 2, p.41 – Inclusive design (equitable use, perceptible information)"
+        "Module 2, p.41 – HCAI two-dimensional framework quadrants",
+        "Module 2, p.67 – Inclusive design (equitable use, perceptible information)",
+        "Module 1, p.35 – Guess the Metaphor answers (teammate, control center)"
       ],
       "solution": {
         "answer": "Visibility → **F** · Consistency → **C** · Control center → **E** · Teammate → **A** · Manual work quadrant → **H** · HCAI goal quadrant → **D** · Equitable use → **G** · Perceptible information → **B**",
@@ -536,8 +540,8 @@ window.STUDY_DATA = {
           "Each description in Column B is almost word for word from a slide, so match them by the slide wording.",
           "**Visibility → F** and **Consistency → C**: Module 1, p.12. Visibility: \"The more visible functions are, the more likely users will know what to do next.\" Consistency: \"similar operations and elements for similar tasks.\"",
           "**Control center → E** and **Teammate → A**: Module 1, p.33. Control center: \"A human monitors and can intervene through a dashboard.\" Teammate: \"AI works alongside you as a collaborative partner, with its own role.\"",
-          "**Manual work quadrant → H** and **HCAI goal quadrant → D**: Module 2, p.29. Manual work is \"high control, low automation\". The HCAI goal is \"high control, high automation\".",
-          "**Equitable use → G** and **Perceptible information → B**: Module 2, p.41. Equitable use: \"useful and marketable to people with diverse abilities.\" Perceptible information: \"communicates necessary information effectively regardless of ambient conditions or sensory abilities.\"",
+          "**Manual work quadrant → H** and **HCAI goal quadrant → D**: Module 2, p.41. Manual work is \"high control, low automation\". The HCAI goal is \"high control, high automation\".",
+          "**Equitable use → G** and **Perceptible information → B**: Module 2, p.67. Equitable use: \"useful and marketable to people with diverse abilities.\" Perceptible information: \"communicates necessary information effectively regardless of ambient conditions or sensory abilities.\"",
           "All eight letters A–H are used exactly once."
         ],
         "table": {
@@ -570,22 +574,22 @@ window.STUDY_DATA = {
             [
               "Manual work quadrant",
               "**H**",
-              "M2 p.29: high control, low automation"
+              "M2 p.41: high control, low automation"
             ],
             [
               "HCAI goal quadrant",
               "**D**",
-              "M2 p.29: high control, high automation"
+              "M2 p.41: high control, high automation"
             ],
             [
               "Equitable use",
               "**G**",
-              "M2 p.41: useful and marketable to people with diverse abilities"
+              "M2 p.67: useful and marketable to people with diverse abilities"
             ],
             [
               "Perceptible information",
               "**B**",
-              "M2 p.41: regardless of ambient conditions or sensory abilities"
+              "M2 p.67: regardless of ambient conditions or sensory abilities"
             ]
           ]
         }
@@ -611,13 +615,14 @@ window.STUDY_DATA = {
         }
       ],
       "slideRefs": [
-        "Module 1, p.33 – HCAI design metaphors (Tool vs. Agent)"
+        "Module 1, p.33 – HCAI design metaphors (Tool vs. Agent)",
+        "Module 1, p.35 – Guess the Metaphor answers"
       ],
       "solution": {
         "correctOption": "A",
         "answer": "True.",
         "steps": [
-          "Module 1, p.33: **Agent**: \"AI acts with its own initiative, like a delegate making calls on your behalf.\" A **Tool** \"only acts when you trigger it.\"",
+          "Module 1, p.33: **Agent**: \"AI acts with its own initiative, like a delegate making calls on your behalf.\" A **Tool** \"only acts when you trigger it.\" Module 1, p.35 gives this same spam filter as its Agent example: \"Decides and acts on its own, without you asking each time.\"",
           "The spam filter \"decides on its own\" what the user never sees. The user did not trigger each decision, so the AI is acting on its own initiative for the user. That is the Agent metaphor, so the statement is **True**."
         ]
       }
@@ -673,13 +678,13 @@ window.STUDY_DATA = {
         }
       ],
       "slideRefs": [
-        "Module 2, p.38 – Google Responsible AI Guidelines"
+        "Module 2, p.51 – Google Responsible AI Guidelines: multiple assessment metrics"
       ],
       "solution": {
         "correctOption": "B",
         "answer": "False.",
         "steps": [
-          "Google guideline 2 on Module 2, p.38: \"**Identify multiple assessment metrics**.\"",
+          "Google guideline 2 on Module 2, p.51: \"**Multiple assessment metrics**: Don't judge the system on one number alone (like accuracy) — evaluate it from several angles, including fairness and safety.\"",
           "Judging the system on a single metric goes against this guideline, so the statement is **False**."
         ]
       }
@@ -704,16 +709,15 @@ window.STUDY_DATA = {
         }
       ],
       "slideRefs": [
-        "Module 2, p.41 – Inclusive design for intelligent systems",
-        "Module 1, p.13 – Golden Rule 2: Seek universal usability"
+        "Module 2, p.71 – Inclusive design: no \"average user\", diversity as a design input",
+        "Module 2, p.67 – Inclusive design principles"
       ],
       "solution": {
         "correctOption": "A",
         "answer": "True.",
         "steps": [
-          "Module 2, p.41 starts inclusive design from Golden Rule 2, \"**Seek universal usability** — design to cater to diverse users across abilities, ages, cultures, and expertise levels\", and says \"AI systems must work for all.\"",
-          "Designing for that full range of users, instead of one typical user, is exactly treating diversity as a design input. So the statement is **True**.",
-          "The phrase \"average user\" itself is not on the slide, but the idea matches it."
+          "Module 2, p.71 says this almost word for word: \"assume that the **'average user' doesn't exist**\" and \"inclusive AI design treats **human diversity as a design input** rather than an edge case.\"",
+          "So the statement is **True**."
         ]
       }
     },
@@ -826,7 +830,7 @@ window.STUDY_DATA = {
       "marks": "3 marks",
       "context": "Question 2 · c)",
       "text": "c) Read the scenario below. (3 marks)\nA university is building a smart library system that recommends study rooms to students. Requirement 1: The system must never recommend a room that is closed, reserved, or full. Requirement 2: It should also rank the available rooms according to each student's personal preferences and past booking behavior.\n\ni. Which context modeling approach is most suitable for each of the two requirements above? Justify each choice.",
-      "notes": "Only part i appears on the paper.",
+      "notes": "Only part i is visible in the photo. The bottom edge of the page is cropped, so a part ii may be missing.",
       "slideRefs": [
         "Module 4, p.13 – Context modeling approaches: model-based vs. data-driven",
         "Module 4, p.14 – Model-based and data-driven techniques",
@@ -853,12 +857,13 @@ window.STUDY_DATA = {
       "text": "d) Read the scenario below. (3 marks)\nA family installs an adaptive smart climate system that senses occupancy and activity, then automatically changes the room temperature. The system does not show what it has detected or why it makes each change. Ahmed noticed that the system made several wrong adjustments in the first week. He has now switched off the automatic mode and controls the temperature manually. Ahmed's father relies on the system completely. He no longer checks the temperature, and he did not notice when a faulty sensor made the system keep his room too cold for several days.\n\ni. Identify the type of trust problem shown by Ahmed and the type shown by his father. (1 mark)",
       "slideRefs": [
         "Module 4, p.26 – Trust calibration in adaptive systems (over-trust and under-trust risks)",
-        "Module 2, p.20 – Testing for AI-adaptive systems: trust calibration"
+        "Module 2, p.27 – Testing for AI-adaptive systems: trust calibration",
+        "Module 2, p.28 – Trust calibration: over-trust and under-trust examples"
       ],
       "solution": {
         "answer": "Ahmed → **under-trust**. His father → **over-trust**.",
         "steps": [
-          "Both terms come from Module 4, p.26, \"Trust Calibration in Adaptive Systems\". Calibrated trust means relying on the system \"the right amount, not too much or too little\" (Module 2, p.20).",
+          "Both terms come from Module 4, p.26, \"Trust Calibration in Adaptive Systems\". Calibrated trust means relying on the system \"the right amount, not too much or too little\" (Module 2, p.27).",
           "**Ahmed: under-trust.** The slide: \"Frequent false positives or **poorly explained adaptations erode trust, causing users to disable useful features and revert to manual control**.\" Ahmed saw wrong adjustments, the system never explained itself, and he switched off automatic mode to control it manually.",
           "**His father: over-trust.** The slide: \"When systems appear too competent, users may **become complacent and fail to monitor for errors**.\" He relies on it completely, stopped checking, and missed the faulty sensor for days."
         ]
@@ -897,17 +902,17 @@ window.STUDY_DATA = {
       "context": "Question 3 — Apply human-centered design methods to the case below by answering the following five subquestions (a,b,c,d, and e). To be answered in (25) Minutes. [ ] / 10 Marks",
       "text": "Case Study: MediRemind\nA health-tech team is designing MediRemind, a context-aware system that helps older adults who live alone take their medication on time. The system uses three things: 1) A smart pill box that detects when it is opened; 2) A voice assistant; and 3) The user's phone. The team follows the Design Thinking process.\n\na) Empathize. Choose two user research methods that the team should use, and justify each choice in the context of MediRemind. At least one method must reveal what users actually do at home. (2 marks)",
       "slideRefs": [
-        "Module 2, p.22 – User research methods (interviews, observation, questionnaires, focus groups)",
-        "Module 2, p.27 – Contextual inquiry for smart environments",
-        "Module 2, p.16 – Empathize for AI-adaptive systems"
+        "Module 2, p.34 – User research methods (interviews, observation, questionnaires, focus groups)",
+        "Module 2, p.39 – Contextual inquiry for smart environments",
+        "Module 2, p.14 – Empathize for AI-adaptive systems"
       ],
       "solution": {
         "answer": "(1) **Observation / contextual inquiry** in the users' homes: shows what they actually do (where the pill box is kept, when they take pills). (2) **Interviews**: reveal how they feel about reminders and how much control they want to keep.",
         "steps": [
-          "Module 2, p.22 lists four methods: interviews (\"hear what they say\"), **observation** (\"**see what they do**\", including contextual inquiry), questionnaires and focus groups.",
-          "**Method 1: observation / contextual inquiry at home.** The question requires a method that shows what users actually **do** at home, and observation is the slide's \"see what they do\" method. Visiting older adults in their own homes (Module 2, p.27: \"Go to the user's workplace/home\") shows where the pill box sits, their daily routine, and whether they can hear a voice assistant or see the phone.",
-          "**Method 2: interviews.** Module 2, p.16 says Empathize for AI-adaptive systems must also uncover how users feel about handing tasks to automation, and that control expectations often have to be asked directly. Its own example: \"Interviewing older adults about a health-monitoring system reveals they want alerts sent to them, not automatic actions taken on their behalf.\" For MediRemind, interviews reveal what kind of reminder feels acceptable and who should be told if a dose is missed.",
-          "Using both is triangulation (Module 2, p.22): what users say plus what they do.",
+          "Module 2, p.34 lists four methods: interviews (\"hear what they say\"), **observation** (\"**see what they do**\", including contextual inquiry), questionnaires and focus groups.",
+          "**Method 1: observation / contextual inquiry at home.** The question requires a method that shows what users actually **do** at home, and observation is the slide's \"see what they do\" method. Visiting older adults in their own homes (Module 2, p.39: \"Go to the user's workplace/home\") shows where the pill box sits, their daily routine, and whether they can hear a voice assistant or see the phone.",
+          "**Method 2: interviews.** Module 2, p.14 says Empathize for AI-adaptive systems must also uncover how users feel about handing tasks to automation, and that control expectations often have to be asked directly. Its own example: \"Interviewing older adults about a health-monitoring system reveals they want alerts sent to them, not automatic actions taken on their behalf.\" For MediRemind, interviews reveal what kind of reminder feels acceptable and who should be told if a dose is missed.",
+          "Using both is triangulation (Module 2, p.34): what users say plus what they do.",
           "Questionnaires or focus groups are weaker choices here: they cannot show behaviour at home, and older adults living alone are hard to gather in groups."
         ]
       }
@@ -946,12 +951,12 @@ window.STUDY_DATA = {
         ]
       },
       "slideRefs": [
-        "Module 2, p.27 – Contextual inquiry for smart environments (Context, Partnership, Interpretation, Focus)"
+        "Module 2, p.39 – Contextual inquiry for smart environments (Context, Partnership, Interpretation, Focus)"
       ],
       "solution": {
         "answer": "1 → **Partnership** · 2 → **Focus** · 3 → **Context** · 4 → **Interpretation**",
         "steps": [
-          "Module 2, p.27 defines the four principles. Match each action to the slide wording.",
+          "Module 2, p.39 defines the four principles. Match each action to the slide wording.",
           "1 → **Partnership**: \"Collaborate with users as **co-investigators**, letting them guide you through their experience.\" The user leads the researcher through her routine.",
           "2 → **Focus**: \"Maintain a clear research focus on specific aspects of the human-AI interaction being studied.\" Only medication reminders are studied.",
           "3 → **Context**: \"Go to the user's workplace/**home** to see how they interact with smart devices in their actual environment.\"",
@@ -994,12 +999,12 @@ window.STUDY_DATA = {
         ]
       },
       "slideRefs": [
-        "Module 2, p.26 – Discovering requirements for intelligent systems"
+        "Module 2, p.38 – Discovering requirements for intelligent systems"
       ],
       "solution": {
         "answer": "1 → **Data** · 2 → **User Experience** · 3 → **Functional** · 4 → **Environmental**",
         "steps": [
-          "Use the requirement types on Module 2, p.26.",
+          "Use the requirement types on Module 2, p.38.",
           "1 → **Data**: \"What data is captured, stored, and processed.\" Opening times are captured and a 30-day history is stored.",
           "2 → **User Experience**: \"How the system feels to users — trust, satisfaction, engagement.\" The key word is \"feel\" (calm and supportive). It is not Usability, which is about how easy the system is to learn and use.",
           "3 → **Functional**: \"What the AI system should do.\" The word \"shall\" plus an action (give a voice reminder when the box is not opened) marks a function.",
@@ -1018,12 +1023,12 @@ window.STUDY_DATA = {
       "context": "Question 3 · Case Study: MediRemind (see Q3 a)",
       "text": "d) Prototype. The AI voice assistant has not been built yet, but the team wants to test how older adults respond to spoken reminders and conversations. Name a suitable low-fidelity prototyping method, and describe how the team would run it for MediRemind. (2 marks)",
       "slideRefs": [
-        "Module 2, p.19 – Prototype for AI-adaptive systems (Wizard of Oz)"
+        "Module 2, p.25 – Prototype for AI-adaptive systems (Wizard of Oz)"
       ],
       "solution": {
         "answer": "**Wizard of Oz.** A hidden team member speaks the reminders and replies (through a speaker placed by the pill box) while the older adult believes the voice assistant is real.",
         "steps": [
-          "Module 2, p.19: you cannot sketch what an AI will say before it is built. The low-fidelity method for this is **Wizard of Oz**: \"a human secretly supplies the AI's responses while the user believes they're talking to a real AI.\" It counts as low-fidelity because it is \"fast, cheap, and nothing real is actually built yet.\"",
+          "Module 2, p.25: you cannot sketch what an AI will say before it is built. The low-fidelity method for this is **Wizard of Oz**: \"a human secretly supplies the AI's responses while the user believes they're talking to a real AI.\" It counts as low-fidelity because it is \"fast, cheap, and nothing real is actually built yet.\"",
           "**How to run it for MediRemind:** put a simple speaker (or a phone acting as the \"assistant\") next to the pill box in the user's home or a home-like room.",
           "A hidden team member (the \"wizard\") watches when the box is opened and, at the scheduled time, speaks a reminder through the speaker, for example \"It's 9 o'clock — time for your morning tablet.\" When the user answers (\"I already took it\", \"Remind me later\"), the wizard replies live as the assistant would.",
           "The team records how users react: whether they hear and understand the voice, whether the tone feels calm, and what they say back. Afterwards they may tell the participant that a person was behind the voice.",
@@ -1057,16 +1062,16 @@ window.STUDY_DATA = {
         ]
       },
       "slideRefs": [
-        "Module 2, p.13 – Design Thinking process is non-linear (small jump vs. big jump)",
-        "Module 2, p.14 – Managing non-linearity: match the jump to the problem"
+        "Module 2, p.11 – Design Thinking process is non-linear (small jump vs. big jump)",
+        "Module 2, p.12 – Managing non-linearity: match the jump to the problem"
       ],
       "solution": {
         "answer": "1 → back to **Prototype** (small jump: the idea is right, only the button design needs fixing). 2 → back to **Empathize** (big jump: the team misunderstood what users actually need).",
         "steps": [
-          "Module 2, p.13 gives two kinds of jump back from Test, with examples that match these two findings almost exactly.",
+          "Module 2, p.11 gives two kinds of jump back from Test, with examples that match these two findings almost exactly.",
           "**Finding 1 → Prototype.** \"Small jump (Test → Prototype): The idea is right, but the design needs a small fix. Example: Users like the reminder feature but find the button confusing — team reworks the prototype only.\" Users liked the voice reminder, so the idea works. Only the hard-to-find button needs redesigning.",
           "**Finding 2 → Empathize.** \"Big jump (Test → Empathize): The team misunderstood the user's actual need. Example: Users ignore the reminder feature entirely because they wanted fewer notifications, not more — team goes back to talk to users again.\" Here the core assumption (more reminders help) was wrong, so the team must understand users' real needs again before redesigning.",
-          "Module 2, p.14 sums it up: \"surface issue → small jump (Prototype); wrong understanding → big jump (Empathize).\""
+          "Module 2, p.12 sums it up: \"surface issue → small jump (Prototype); wrong understanding → big jump (Empathize).\""
         ],
         "table": {
           "headers": [
@@ -1406,7 +1411,7 @@ window.STUDY_DATA = {
       ],
       "slideRefs": [
         "Module 3, p.62 – Choosing the right interface",
-        "Module 2, p.26 – Requirements",
+        "Module 2, p.38 – Requirements",
         "Module 1, p.5 – Usability (ISO 9241-11)"
       ],
       "solution": {
@@ -1442,7 +1447,7 @@ window.STUDY_DATA = {
         }
       ],
       "slideRefs": [
-        "Module 2, p.29 – HCAI two-dimensional framework",
+        "Module 2, p.41 – HCAI two-dimensional framework",
         "Module 3, p.63 – HCAI framework applied to post-GUI",
         "Module 4, p.24 – HCAI framework for adaptive systems"
       ],
@@ -1724,7 +1729,7 @@ window.STUDY_DATA = {
         "Module 1, p.24 – People vs computers / supertools",
         "Module 1, p.31 – Traditional AI vs Human-Centered AI",
         "Module 1, p.27 – AI incidents (IBM Watson)",
-        "Module 2, pp.29–30 – HCAI framework & application levels"
+        "Module 2, pp.41–42 – HCAI framework & application levels"
       ],
       "solution": {
         "answer": "System A is better. It amplifies the doctor's judgment instead of replacing it.",
@@ -1798,8 +1803,8 @@ window.STUDY_DATA = {
       "unassignedReason": "Evaluation techniques for AI systems (analytics, field studies, bias audits, alongside heuristic evaluation, usability testing and A/B testing) are not taught as a topic in Modules 1–4. This looks like a later evaluation module (CLO 2.3).",
       "relatedSlides": [
         "Module 3, p.61 – Evaluating post-GUI interfaces (heuristic evaluation)",
-        "Module 2, p.19 – A/B testing with live recommendations",
-        "Module 2, p.20 – Testing AI systems: trust, fairness and bias",
+        "Module 2, p.25 – A/B testing with live recommendations",
+        "Module 2, p.27 – Testing AI systems: trust, fairness and bias",
         "Module 4, p.36 – Fairness and reliability in context inference (test diverse users)"
       ],
       "solution": {
@@ -1867,7 +1872,7 @@ window.STUDY_DATA = {
           "This topic is not in your slides yet, so the answer uses the standard meaning of each technique.",
           "**Heuristic Evaluation**: experts review the design against known usability principles, with no users involved. **Usability Testing**: representative users perform tasks in a controlled setting (often a lab) while you observe and measure. **A/B Testing**: two versions are shown to different (usually random) user groups at the same time and compared on a metric. **Analytics**: automatically logged usage data (counts, rates, drop-offs) analysed over time. **Field Study**: the system is used by real people in their real environment, and the team observes how it works there. **Bias Audits**: checking whether the AI performs worse or decides unfairly for a particular group.",
           "Look for the deciding words. \"Experts\" + \"checklist\" → heuristic evaluation. \"Lab\" + \"typical users\" → usability testing. \"Two versions\" / \"half of visitors\" → A/B testing. \"Track how many…\" / \"records how many…\" → analytics. \"Real users\" / \"live\" / \"real-world conditions\" → field study. \"Unfairly\" / \"a specific group\" → bias audit.",
-          "Related ideas in your slides: Module 2, p.19 lists A/B testing with live recommendations, Module 2, p.20 asks \"does it work well for everyone?\" (fairness and bias), and Module 3, p.61 lists heuristic evaluation."
+          "Related ideas in your slides: Module 2, p.25 lists A/B testing with live recommendations, Module 2, p.27 asks \"does it work well for everyone?\" (fairness and bias), and Module 3, p.61 lists heuristic evaluation."
         ]
       }
     },
@@ -1898,7 +1903,7 @@ window.STUDY_DATA = {
         }
       ],
       "slideRefs": [
-        "Module 2, p.27 – Contextual inquiry for smart environments"
+        "Module 2, p.39 – Contextual inquiry for smart environments"
       ],
       "solution": {
         "correctOption": "B",
@@ -1937,9 +1942,9 @@ window.STUDY_DATA = {
         }
       ],
       "slideRefs": [
-        "Module 2, p.26 – Ethical requirements",
+        "Module 2, p.38 – Ethical requirements",
         "Module 1, p.31 – Traditional AI vs HCAI",
-        "Module 1, p.39 – Challenges of invisible AI"
+        "Module 1, p.42 – Challenges of invisible AI"
       ],
       "solution": {
         "correctOption": "B",
@@ -1979,13 +1984,14 @@ window.STUDY_DATA = {
         }
       ],
       "slideRefs": [
-        "Module 2, p.44 – HCAI process"
+        "Module 1, p.30 – HCAI has two parts: process and product",
+        "Module 2, p.75 – Participatory AI design: a practical process"
       ],
       "solution": {
         "correctOption": "B",
         "answer": "B — User observation → stakeholder engagement → usability testing → iterative refinement → continuing evaluation.",
         "steps": [
-          "Module 2 states the **HCAI Process** (Shneiderman, 2022) as: \"User observation + stakeholder engagement + usability testing + iterative refinement + continuing evaluation\".",
+          "The earlier version of the Module 2 slides stated the **HCAI Process** (Shneiderman, 2022) as: \"User observation + stakeholder engagement + usability testing + iterative refinement + continuing evaluation\". The updated deck no longer has this sentence; the pages in the note are the closest ones.",
           "Only option **B** keeps that exact order.",
           "Memory aid: first **observe** users, then **involve** stakeholders, then **test**, then **refine**, and keep **evaluating** after launch."
         ]
@@ -2018,9 +2024,9 @@ window.STUDY_DATA = {
         }
       ],
       "slideRefs": [
-        "Module 2, pp.7–10 – Desirable / feasible / viable",
-        "Module 2, p.11 – Principles of design thinking",
-        "Module 2, p.12 – Five phases"
+        "Module 2, pp.5–8 – Desirable / feasible / viable",
+        "Module 2, p.9 – Principles of design thinking",
+        "Module 2, p.10 – Five phases"
       ],
       "solution": {
         "correctOption": "C",
@@ -2059,7 +2065,7 @@ window.STUDY_DATA = {
         }
       ],
       "slideRefs": [
-        "Module 2, p.26 – Discovering requirements for intelligent systems"
+        "Module 2, p.38 – Discovering requirements for intelligent systems"
       ],
       "solution": {
         "correctOption": "B",
@@ -2111,7 +2117,7 @@ window.STUDY_DATA = {
       "unassignedReason": "Two of the six terms, local explanations and interactive exploration, are explainable-AI concepts that are not in Modules 1–4. (Privacy, controllability and transparency appear in Module 3, p.48 and Module 4, pp.2 and 28; Module 4, p.35 covers explainability only in general.) This probably belongs to a later chapter on explainability and ethics.",
       "relatedSlides": [
         "Module 3, p.48 – HCAI principles: transparency, controllability, predictability, privacy",
-        "Module 2, p.26 – Ethical requirements: privacy, fairness, transparency, accountability",
+        "Module 2, p.38 – Ethical requirements: privacy, fairness, transparency, accountability",
         "Module 4, p.28 – Ethical principles for HCAI systems",
         "Module 4, p.35 – Explainability and user control"
       ],
@@ -2367,7 +2373,7 @@ window.STUDY_DATA = {
       "text": "Below are three use cases for discovering requirements for intelligent systems. For each one, identify a single primary requirement attribute it best demonstrates.\n\n1. A weather prediction AI must ingest 30 years of hourly satellite images, temperature logs, and barometric pressure readings from 500 global stations, and it must continuously update its training set with fresh data every 6 hours.\nRequirement attribute:\n\n2. A self-driving delivery vehicle must function flawlessly in dense city traffic, heavy snowfall, and underground parking garages with no GPS signal, while its sensors adapt automatically to low light and reflective wet surfaces.\nRequirement attribute:\n\n3. [Use case 3 is not visible in the scan]",
       "notes": "Use case 3 is missing from the screenshot, so only items 1 and 2 are solved.",
       "slideRefs": [
-        "Module 2, p.26 – Discovering requirements for intelligent systems"
+        "Module 2, p.38 – Discovering requirements for intelligent systems"
       ],
       "solution": {
         "answer": "1 → **Data** requirement · 2 → **Environmental** requirement · 3 → not visible in the scan",
@@ -2428,8 +2434,8 @@ window.STUDY_DATA = {
       "chapter": "ch2",
       "text": "Below is a use case. Identify a key characteristic(s) of Design Thinking it best demonstrates.\n\n1. A food delivery app team creates a rough paper prototype of a new \"reorder favourites\" button, tests it with five users, fails miserably when everyone taps the wrong spot, then tweaks and retests a new version the very next day without any coding.\nKey characteristic(s):",
       "slideRefs": [
-        "Module 2, p.11 – Principles of design thinking",
-        "Module 2, pp.13–14 – Non-linearity"
+        "Module 2, p.9 – Principles of design thinking",
+        "Module 2, pp.11–12 – Non-linearity"
       ],
       "solution": {
         "answer": "**Iterative** and **Experimental**, and also human-centered because it is tested with real users.",
@@ -2571,8 +2577,8 @@ window.STUDY_DATA = {
         }
       ],
       "slideRefs": [
-        "Module 1, p.36 – Calm Technology",
-        "Module 1, p.39 – Challenges (user control and override)"
+        "Module 1, p.39 – Calm Technology",
+        "Module 1, p.42 – Challenges (user control and override)"
       ],
       "solution": {
         "correctOption": "B",
@@ -2680,13 +2686,13 @@ window.STUDY_DATA = {
       ],
       "slideRefs": [
         "Module 4, p.24 – HCAI framework for adaptive systems",
-        "Module 2, p.29 – HCAI two-dimensional framework"
+        "Module 2, p.41 – HCAI two-dimensional framework"
       ],
       "solution": {
         "correctOption": "C",
         "answer": "C — High Human Control + High Computer Automation.",
         "steps": [
-          "\"Two-dimensional HCAI framework for adaptive systems\" is the title of Module 4, p.24 (first introduced in Module 2, p.29).",
+          "\"Two-dimensional HCAI framework for adaptive systems\" is the title of Module 4, p.24 (first introduced in Module 2, p.41).",
           "The four quadrants: Manual operation (high control, low automation), **HCAI goal (high control, high automation)**, Poor outcomes (low, low), Risky autonomy (low control, high automation).",
           "Module 4's examples: HCAI goal = \"Nest + user override\", \"Adaptive with user control\". Risky autonomy = \"Fully autonomous smart home, no override capability\".",
           "A is \"poor outcomes\" and B is \"manual operation\"."
@@ -2887,7 +2893,7 @@ window.STUDY_DATA = {
       },
       "slideRefs": [
         "Module 1, p.31 – Traditional AI vs Human-Centered AI",
-        "Module 2, p.30 – Consequential applications"
+        "Module 2, p.42 – Consequential applications"
       ],
       "solution": {
         "answer": "1 → **Human-Centered AI** · 2 → **Traditional AI** · 3 → **Human-Centered AI**",
