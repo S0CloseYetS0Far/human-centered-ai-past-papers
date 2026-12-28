@@ -1,6 +1,6 @@
 window.STUDY_DATA = {
   "course": "CS1352 — Human Centered Intelligent Systems Design",
-  "updated": "2026-11-10",
+  "updated": "2026-12-28",
   "sources": {
     "final-2026": {
       "label": "Final Exam — 2nd Semester 2026",
@@ -185,6 +185,46 @@ window.STUDY_DATA = {
         "Data minimization"
       ],
       "slideCount": 43
+    },
+    {
+      "id": "ch5",
+      "number": 5,
+      "title": "Evaluation, Trust, and Human–AI Collaboration",
+      "slides": "slides/Module5_HCAI_V2.pdf",
+      "summary": "How to evaluate AI-driven systems before and after launch, how to make them explainable, accountable, accessible and appropriately trusted, and the levels of human–AI collaboration.",
+      "topics": [
+        "Requirements vs evaluation: same methods, different purpose",
+        "Evaluation approaches: controlled, field, expert and analytics-based",
+        "Heuristic evaluation (Nielsen) and its AI-specific extensions; bias audits",
+        "Analytics: interaction logging, funnel analysis, behavioral cohort analysis, sentiment and feedback analysis",
+        "Think-aloud, satisfaction questionnaires (SUS, UMUX, NASA-TLX) and focus groups",
+        "Technical and human-centered challenges in evaluating AI systems",
+        "Post-hoc vs prospective explainability; XAI techniques: feature importance, LIME, SHAP",
+        "Accountability: human responsibility, audit trails, auditability, human oversight",
+        "Accessibility: WCAG POUR (perceivable, operable, understandable, robust)",
+        "Trust calibration: over-trust, under-trust, calibrated trust",
+        "Bias testing, four governance levels, independent oversight",
+        "Levels of human–AI collaboration, from information provider to assured autonomy"
+      ],
+      "keyTerms": [
+        "Heuristic evaluation",
+        "Bias audit",
+        "A/B testing",
+        "Field study",
+        "Analytics",
+        "Think-aloud",
+        "SUS",
+        "Post-hoc explanation",
+        "Prospective explainability",
+        "LIME",
+        "SHAP",
+        "Feature importance",
+        "Audit trail",
+        "POUR",
+        "Trust calibration",
+        "Governance"
+      ],
+      "slideCount": 40
     }
   ],
   "questions": [
@@ -858,7 +898,8 @@ window.STUDY_DATA = {
       "slideRefs": [
         "Module 4, p.26 – Trust calibration in adaptive systems (over-trust and under-trust risks)",
         "Module 2, p.27 – Testing for AI-adaptive systems: trust calibration",
-        "Module 2, p.28 – Trust calibration: over-trust and under-trust examples"
+        "Module 2, p.28 – Trust calibration: over-trust and under-trust examples",
+        "Module 5, p.31 – Trust calibration in AI systems (recalled from Module 4)"
       ],
       "solution": {
         "answer": "Ahmed → **under-trust**. His father → **over-trust**.",
@@ -879,7 +920,8 @@ window.STUDY_DATA = {
       "context": "Question 2 · d) smart climate system (Ahmed and his father)",
       "text": "ii. Propose two design features that would help calibrate both users' trust. (2 marks)",
       "slideRefs": [
-        "Module 4, p.26 – Trust calibration in adaptive systems (show current status, mental models, stop actions)"
+        "Module 4, p.26 – Trust calibration in adaptive systems (show current status, mental models, stop actions)",
+        "Module 5, p.31 – Trust calibration in AI systems (recalled from Module 4)"
       ],
       "solution": {
         "answer": "Any two of the trust-calibration features, for example: (1) **Show current status and explain each change** (\"Occupancy detected, 2 people. Lowering to 22 °C because the room is in use\"). (2) **Allow easy override and undo**, plus an alert when a reading looks wrong (\"Bedroom has been at 16 °C for 2 days — check sensor?\").",
@@ -1749,7 +1791,7 @@ window.STUDY_DATA = {
       "ref": "Q4 · Part 1",
       "page": 6,
       "marks": "10 marks",
-      "chapter": null,
+      "chapter": "ch5",
       "context": "QUESTION 4\n[CLO 2.3] – Evaluate usability, effectiveness, accessibility, and ethical performance of intelligent systems through user testing and feedback.",
       "text": "Part 1. For each of the following scenarios, select the MOST suitable evaluation technique from the list provided below. Write only the name of the technique.\nEvaluation Techniques for AI Systems (for recall)\n• Heuristic Evaluation\n• Usability Testing\n• A/B Testing\n• Analytics\n• Field Study\n• Bias Audits",
       "table": {
@@ -1800,13 +1842,6 @@ window.STUDY_DATA = {
           ]
         ]
       },
-      "unassignedReason": "Evaluation techniques for AI systems (analytics, field studies, bias audits, alongside heuristic evaluation, usability testing and A/B testing) are not taught as a topic in Modules 1–4. This looks like a later evaluation module (CLO 2.3).",
-      "relatedSlides": [
-        "Module 3, p.61 – Evaluating post-GUI interfaces (heuristic evaluation)",
-        "Module 2, p.25 – A/B testing with live recommendations",
-        "Module 2, p.27 – Testing AI systems: trust, fairness and bias",
-        "Module 4, p.36 – Fairness and reliability in context inference (test diverse users)"
-      ],
       "solution": {
         "answer": "1 Bias Audits · 2 Field Study · 3 A/B Testing · 4 Heuristic Evaluation · 5 Analytics · 6 Usability Testing · 7 Field Study · 8 A/B Testing · 9 Bias Audits · 10 Analytics",
         "table": {
@@ -1869,12 +1904,20 @@ window.STUDY_DATA = {
           ]
         },
         "steps": [
-          "This topic is not in your slides yet, so the answer uses the standard meaning of each technique.",
-          "**Heuristic Evaluation**: experts review the design against known usability principles, with no users involved. **Usability Testing**: representative users perform tasks in a controlled setting (often a lab) while you observe and measure. **A/B Testing**: two versions are shown to different (usually random) user groups at the same time and compared on a metric. **Analytics**: automatically logged usage data (counts, rates, drop-offs) analysed over time. **Field Study**: the system is used by real people in their real environment, and the team observes how it works there. **Bias Audits**: checking whether the AI performs worse or decides unfairly for a particular group.",
+          "These techniques come from Module 5. Page 9 gives the four approaches (controlled, field, expert, analytics-based), and page 10 lists the methods in each.",
+          "**Heuristic Evaluation** (pp.9, 11): experts inspect the system against established usability principles, without users. **Usability Testing** (a controlled evaluation, p.9): users do tasks under planned conditions while researchers watch and measure. **A/B Testing** (p.10; Module 2, p.25): two versions are compared with actual users to see which performs better. **Analytics** (pp.9, 13): usage data is collected and analyzed, often during real-world use. **Field Study** (p.9): the system is evaluated in its natural environment, in everyday situations. **Bias Audits** (p.12): a systematic check of \"whether an AI system produces unfair results for different user groups\".",
           "Look for the deciding words. \"Experts\" + \"checklist\" → heuristic evaluation. \"Lab\" + \"typical users\" → usability testing. \"Two versions\" / \"half of visitors\" → A/B testing. \"Track how many…\" / \"records how many…\" → analytics. \"Real users\" / \"live\" / \"real-world conditions\" → field study. \"Unfairly\" / \"a specific group\" → bias audit.",
-          "Related ideas in your slides: Module 2, p.25 lists A/B testing with live recommendations, Module 2, p.27 asks \"does it work well for everyone?\" (fairness and bias), and Module 3, p.61 lists heuristic evaluation."
+          "Module 5, p.19 helps separate the close ones: analytics shows real behavior but gives \"no why data\", while field studies capture the \"natural context\" but are hard to control."
         ]
-      }
+      },
+      "slideRefs": [
+        "Module 5, pp.9–10 – Evaluation approaches and the methods in each",
+        "Module 5, p.11 – Heuristic evaluation for AI",
+        "Module 5, p.12 – Bias audit",
+        "Module 5, p.13 – Analytical methods",
+        "Module 5, p.19 – Comparing evaluation methods",
+        "Module 2, p.25 – A/B testing with live recommendations"
+      ]
     },
     {
       "id": "midterm-2026-q1a-1",
@@ -2083,7 +2126,7 @@ window.STUDY_DATA = {
       "ref": "Q1 (b)",
       "page": 2,
       "marks": "5 marks",
-      "chapter": null,
+      "chapter": "ch5",
       "context": "CLO 1.1 · Question 1",
       "text": "b. Match the following scenarios to the best possible Term.\n1. Privacy   2. Controllability   3. Interactive exploration\n4. Local explanations   5. Fairness   6. Transparency",
       "table": {
@@ -2114,13 +2157,6 @@ window.STUDY_DATA = {
           ]
         ]
       },
-      "unassignedReason": "Two of the six terms, local explanations and interactive exploration, are explainable-AI concepts that are not in Modules 1–4. (Privacy, controllability and transparency appear in Module 3, p.48 and Module 4, pp.2 and 28; Module 4, p.35 covers explainability only in general.) This probably belongs to a later chapter on explainability and ethics.",
-      "relatedSlides": [
-        "Module 3, p.48 – HCAI principles: transparency, controllability, predictability, privacy",
-        "Module 2, p.38 – Ethical requirements: privacy, fairness, transparency, accountability",
-        "Module 4, p.28 – Ethical principles for HCAI systems",
-        "Module 4, p.35 – Explainability and user control"
-      ],
       "solution": {
         "answer": "1 **Local explanations** · 2 **Transparency** · 3 **Privacy** · 4 **Controllability** · 5 **Interactive exploration** · (**Fairness** is not used)",
         "table": {
@@ -2160,11 +2196,18 @@ window.STUDY_DATA = {
         "steps": [
           "There are 6 terms for 5 scenarios, so one term is left over. Match the clearest ones first.",
           "**Privacy, Controllability and Transparency** are in your slides (Module 3, p.48 / Module 4, p.2): privacy = sensing and data collection must respect consent and data protection; controllability = users can override, adjust or disable adaptive behaviors; transparency = users understand WHAT the system is adapting and WHY. That settles scenarios 3, 4 and 2.",
-          "**Local explanations** (not in your slides) explain why the AI made **one particular** prediction, for example which features weighed most for this patient. The doctor's \"this specific case used 72% weight on cholesterol\" is exactly that.",
-          "**Interactive exploration** (not in your slides) lets users adjust inputs and watch the AI's output change straight away, to understand the model by experimenting. The traffic simulator scenario does this.",
-          "**Fairness** (equal treatment across groups) fits none of the scenarios, so it is the unused term."
+          "**Local explanations** are on Module 5, p.26: LIME (\"Local Explanation\") answers \"Why **this particular** prediction?\" for one case. The doctor's \"this specific case used 72% weight on cholesterol\" is exactly that.",
+          "**Interactive exploration** is not named in your slides. It means users change inputs and see the predicted result straight away. The closest slide idea is prospective explainability (Module 5, pp.23–24), which \"shows options and consequences before the user acts\". The traffic simulator scenario does this before real deployment.",
+          "**Fairness** (how the AI treats different groups; Module 5, p.32) fits none of the scenarios, so it is the unused term."
         ]
-      }
+      },
+      "slideRefs": [
+        "Module 5, p.26 – XAI techniques: LIME (local explanation)",
+        "Module 5, pp.23–24 – Prospective vs post-hoc explainability",
+        "Module 5, p.32 – Bias testing to enhance fairness",
+        "Module 4, p.28 – Ethical principles for HCAI systems",
+        "Module 3, p.48 – HCAI principles: transparency, controllability, predictability, privacy"
+      ]
     },
     {
       "id": "midterm-2026-q2a",
